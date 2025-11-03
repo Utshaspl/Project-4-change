@@ -1,0 +1,85 @@
+<link rel="stylesheet" href="../project/mycss.css">
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code4Change</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+    <div class="header-top">
+        <div class="header-buttons">
+            <button class="btn signin"><a href="signin.html">Sign in</a></button>
+            <button class="btn signup"><a href="signup.html">Sign Up</a></button>
+        </div>
+    </div>
+
+    <img src="hospital.jpg" alt="hospital location">
+    <h1>সহজ চিকিৎসা কেন্দ্র</h1>
+    <p>
+        <h2 style="margin-left: 10px">বাংলাদেশের গ্রামীণ জনপদে মানসিক ও শারীরিক স্বাস্থ্যসেবা সহজলভ্য করার একটি প্রয়াস।</h2>
+    </p>
+</header>
+
+
+    <nav>
+        <ul>
+            <li><a href="#mission1">১. মানসিক স্বাস্থ্য চেক-ইন</a></li>
+            <li><a href="#mission2">২. কমিউনিটি স্বাস্থ্য ম্যাপ</a></li>
+            <li><a href="#mission3">৩. বেনামী সাহায্য চাওয়া</a></li>
+           
+        </ul>
+    </nav>
+
+    <main>
+        <section id="mission1">
+            <h2>১: মানসিক স্বাস্থ্য চেক-ইন</h2>
+            <div class="card">
+                <h3>আজ আপনার মনের অবস্থা কেমন?</h3>
+                <p>এখানে ব্যবহারকারীরা তাদের দৈনিক মানসিক অবস্থা সহজ ভাবে জানাতে পারবে।</p>
+                <form>
+                    <label for="mood">আপনার অনুভূতি:</label>
+                    <select id="mood" name="mood">
+                        <option value="happy">মন ভালো লাগছে</option>
+                        <option value="neutral">সাধারণ</option>
+                        <option value="sad">মন খারাপ লাগছে</option>
+                        <option value="stressed">খুব দুশ্চিন্তায় আছি</option>
+                    </select>
+                    <button type="submit">জমা দিন</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="mission2">
+            <h2>২: কমিউনিটি স্বাস্থ্য ম্যাপ</h2>
+            <div class="card">
+                <h3>আপনার কাছাকাছি কোথায় সাহায্য পাবেন?</h3>
+                <p>এখানে একটি সহজ ম্যাপ বা তালিকা থাকবে যেখানে কমিউনিটি ক্লিনিক, হাসপাতাল, এবং ফার্মেসীর ঠিকানা খুঁজে পাওয়া যাবে।</p>
+                <div class="map-placeholder">
+                   
+                    <img src="map.jpg" alt="hospital location">
+                </div>
+            </div>
+        </section>
+
+        <section id="mission3">
+            <h2> ৩: বেনামী সাহায্য চাওয়া</h2>
+            <div class="card">
+                <h3>সাহায্য প্রয়োজন? ভয় পাবেন না, আপনার পরিচয় গোপন থাকবে।</h3>
+                <p>এই ফরমের মাধ্যমে ব্যবহারকারীরা বেনামে মানসিক স্বাস্থ্য সহায়তার জন্য আবেদন করতে পারবে।</p>
+                <form>
+                    <textarea placeholder="আপনার মনের কথা লিখুন..." rows="5"></textarea>
+                    <button type="submit">আবেদন করুন</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; ২০২৫ মনবন্ধু হ্যাকাথন প্রজেক্ট</p>
+    </footer>
+</body>
+</html>
+
